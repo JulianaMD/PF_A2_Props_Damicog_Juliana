@@ -1,8 +1,10 @@
+import MyButton from "./MyButton";
+
 function TaskInput() {
   return (
     <div className="task-input">
       <input type="text" placeholder="Enter a task..." />
-      <button>Add Task</button>
+      <MyButton label="Add Task" color="green" />
     </div>
   );
 }
